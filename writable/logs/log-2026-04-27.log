@@ -1,0 +1,494 @@
+DEBUG - 2026-04-27 16:33:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:33:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:33:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:34:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:34:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:36:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:37:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:48:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:48:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:48:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:48:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:49:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:49:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:50:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:50:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:54:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:54:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:54:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:59:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 16:59:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:00:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:01:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:01:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:06:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 17:07:50 --> TypeError: Unsupported operand types: App\Controllers\Admin - string
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Controllers\Admin.php on line 9.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 17:07:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 17:07:56 --> TypeError: Unsupported operand types: App\Controllers\Admin - string
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Controllers\Admin.php on line 9.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 17:08:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:09:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:11:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 17:11:47 --> ErrorException: Undefined property: App\Controllers\Admin::$db
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Controllers\Admin.php on line 9.
+ 1 APPPATH\Controllers\Admin.php(9): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin::$db', 'C:\\xampp\\htdocs\\expancess\\app\\Controllers\\Admin.php', 9)
+ 2 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 3 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 4 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 17:14:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:15:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:17:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:17:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:17:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:28:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:29:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:30:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:30:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:31:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:31:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:34:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:34:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:34:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:34:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:35:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:35:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:35:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:36:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:36:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:36:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:37:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:37:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:37:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:37:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:38:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:40:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:41:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:41:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:42:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:42:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:42:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:45:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:45:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:45:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:47:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 17:47:54 --> ErrorException: Undefined variable $users
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 43.
+ 1 APPPATH\Views\pages\userapproval.php(43): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $users', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 43)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 17:47:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 17:48:00 --> ErrorException: Undefined variable $users
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 43.
+ 1 APPPATH\Views\pages\userapproval.php(43): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $users', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 43)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 17:48:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:57:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 17:58:16 --> ErrorException: Undefined variable $users
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 43.
+ 1 APPPATH\Views\pages\userapproval.php(43): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $users', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 43)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 17:58:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:59:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:59:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:59:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:59:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 17:59:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:00:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:00:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 18:01:50 --> ErrorException: Undefined variable $row
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 55.
+ 1 APPPATH\Views\pages\userapproval.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $row', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 55)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 18:02:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:03:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:03:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:03:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:03:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:04:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:06:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:06:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 18:08:59 --> ErrorException: Undefined array key "name"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 42.
+ 1 APPPATH\Views\pages\userapproval.php(42): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "name"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 42)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 18:09:10 --> ErrorException: Undefined array key "payment_image"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 44.
+ 1 APPPATH\Views\pages\userapproval.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "payment_image"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 44)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 18:10:26 --> ErrorException: Undefined array key "payment_image"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 44.
+ 1 APPPATH\Views\pages\userapproval.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "payment_image"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 44)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 18:10:38 --> ErrorException: Undefined array key "payment_image"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 44.
+ 1 APPPATH\Views\pages\userapproval.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "payment_image"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 44)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 18:11:46 --> ErrorException: Undefined array key "payment_image"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 45.
+ 1 APPPATH\Views\pages\userapproval.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "payment_image"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 45)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 18:11:57 --> ErrorException: Undefined array key "transaction_number"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 45.
+ 1 APPPATH\Views\pages\userapproval.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "transaction_number"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 45)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 18:12:30 --> ErrorException: Undefined array key "payment_image"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 44.
+ 1 APPPATH\Views\pages\userapproval.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "payment_image"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 44)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 18:12:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:12:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 18:13:11 --> ErrorException: Undefined array key "payment_image"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 44.
+ 1 APPPATH\Views\pages\userapproval.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "payment_image"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 44)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 18:14:05 --> ErrorException: Undefined array key "payment_image"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 45.
+ 1 APPPATH\Views\pages\userapproval.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "payment_image"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 45)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 18:14:16 --> ErrorException: Undefined array key "payment_image"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 45.
+ 1 APPPATH\Views\pages\userapproval.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "payment_image"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 45)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 18:14:28 --> ErrorException: Undefined array key "payment_image"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 45.
+ 1 APPPATH\Views\pages\userapproval.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "payment_image"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 45)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 18:14:45 --> ErrorException: Undefined array key "payment_image"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 45.
+ 1 APPPATH\Views\pages\userapproval.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "payment_image"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 45)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 18:15:09 --> ErrorException: Undefined array key "payment_image"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 45.
+ 1 APPPATH\Views\pages\userapproval.php(45): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "payment_image"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 45)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 18:15:57 --> ErrorException: Undefined array key "payment_image"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 44.
+ 1 APPPATH\Views\pages\userapproval.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "payment_image"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 44)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 18:16:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-27 18:16:05 --> ErrorException: Undefined array key "payment_image"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 44.
+ 1 APPPATH\Views\pages\userapproval.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "payment_image"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 44)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 18:16:23 --> ErrorException: Undefined array key "payment_image"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 44.
+ 1 APPPATH\Views\pages\userapproval.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "payment_image"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 44)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 18:16:34 --> ErrorException: Undefined array key "transaction_number"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 44.
+ 1 APPPATH\Views\pages\userapproval.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "transaction_number"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 44)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-27 18:17:13 --> ErrorException: Undefined array key "payment_image"
+[Method: GET, Route: admin/userapproval]
+in APPPATH\Views\pages\userapproval.php on line 44.
+ 1 APPPATH\Views\pages\userapproval.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "payment_image"', 'C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php', 44)
+ 2 SYSTEMPATH\View\View.php(240): include('C:\\xampp\\htdocs\\expancess\\app\\Views\\pages\\userapproval.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('pages/userapproval', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('pages/userapproval', [...])
+ 6 APPPATH\Controllers\Admin.php(10): App\Controllers\BaseController->view('pages/userapproval', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Admin->userapproval()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-27 18:17:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:19:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:21:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:22:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:22:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:22:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:24:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:24:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:24:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:25:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:25:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:25:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:26:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:26:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:26:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:32:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:32:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:32:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:33:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:33:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:34:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:34:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:34:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:34:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:34:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:34:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:35:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:35:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:35:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:38:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:38:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:40:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:45:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:45:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:45:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:45:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:45:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:45:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:45:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:45:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:45:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:45:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:45:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:45:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:45:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:45:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:45:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:46:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:46:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-27 18:46:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
